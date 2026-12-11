@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Guia do teste · Plantão em Dia</title>
+<link rel="icon" href="./icon.svg" />
+<style>
+:root { --bg: #f3f6f5; --surface: #fff; --line: #dde5e2; --fg: #17211f; --muted: #5d6b67; --accent: #0f766e; --accent-soft: #d5f0eb; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0e1513; --surface: #16201d; --line: #2a3934; --fg: #e7efec; --muted: #94a5a0; --accent: #2dd4bf; --accent-soft: #123a35; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 28px max(18px, env(safe-area-inset-left)) 48px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+header img { width: 44px; height: 44px; border-radius: 12px; }
+h1 { font-size: 1.6rem; line-height: 1.2; margin: 0; text-wrap: balance; }
+h2 { font-size: 1.12rem; margin: 30px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 18px; }
+.selo { display: inline-block; background: var(--accent-soft); color: var(--accent); border-radius: 99px; padding: 2px 10px; font-size: .78rem; font-weight: 700; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 12px 0; }
+ol, ul { padding-left: 1.3em; } li { margin: 6px 0; }
+.check li { list-style: none; position: relative; } .check li::before { content: "☐"; position: absolute; left: -1.3em; color: var(--accent); }
+a { color: var(--accent); }
+.botao { display: inline-block; background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 12px; margin-top: 8px; }
+small, .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="./icon-192.png" alt="" /><div><h1>Guia do teste</h1><span class="selo">Plantão em Dia · versão de teste</span></div></header>
+  <p class="sub">Obrigado por aceitar testar! O Plantão em Dia ajuda profissionais de saúde a controlar plantões e saber quem pagou, quem está devendo e o que está atrasado.</p>
+
+  <a class="botao" href="./">Abrir o app</a>
+
+  <h2>1. Comece em 2 minutos</h2>
+  <div class="card">
+    <ol>
+      <li>Abra o app pelo botão acima e toque em <b>Criar conta</b>. Use seu e-mail e uma senha com pelo menos 8 caracteres, com letras e números.</li>
+      <li>Leia e aceite os <a href="./termos.html">termos do teste</a>.</li>
+      <li>Escolha <b>conhecer com dados de exemplo</b> (dá para apagar depois) ou <b>começar do zero</b> com seus plantões reais.</li>
+    </ol>
+  </div>
+
+  <h2>2. Instale no celular (recomendado)</h2>
+  <div class="card">
+    <p><b>iPhone:</b> abra o link no <b>Safari</b> → toque em <b>Compartilhar</b> (quadrado com seta) → <b>Adicionar à Tela de Início</b>.</p>
+    <p><b>Android:</b> abra no <b>Chrome</b> → menu <b>⋮</b> → <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</p>
+    <p class="muted">Depois de instalado, ele abre como um aplicativo e funciona mesmo sem internet. A mesma conta funciona no computador.</p>
+  </div>
+
+  <h2>3. O que testar</h2>
+  <div class="card">
+    <ul class="check">
+      <li>Cadastrar seus locais (hospital, UPA, clínica, prefeitura) com o valor do plantão e o prazo de pagamento.</li>
+      <li>Registrar os plantões do mês. Para plantões fixos, use “Repetir nas semanas seguintes”.</li>
+      <li>Marcar um recebimento, inclusive um pagamento de vários plantões de uma vez ou com valor menor que o combinado.</li>
+      <li>Ver “Quem está me devendo” e testar o botão <b>Cobrar</b> (mensagem pronta para WhatsApp ou e-mail).</li>
+      <li>Usar o Calendário e exportar seus plantões para a agenda do celular.</li>
+      <li>Abrir os Relatórios e exportar para Excel.</li>
+      <li>Usar no celular e no computador com a mesma conta.</li>
+    </ul>
+  </div>
+
+  <h2>4. Mande sua opinião</h2>
+  <div class="card">
+    <p>No celular, toque em <b>“Teste · opinar”</b> no topo da tela. No computador, use <b>“Enviar opinião”</b> no menu à esquerda. Também fica em <b>Mais → Versão de teste</b>.</p>
+    <p>Vale tudo: algo que não entendeu, um erro, uma conta que não bateu, uma ideia. Se o app travar, um aviso técnico é enviado sozinho (sem os seus valores).</p>
+  </div>
+
+  <h2>Dúvidas rápidas</h2>
+  <div class="card">
+    <p><b>Alguém vê meus valores?</b> Não pelo app: cada conta só enxerga os próprios dados. Veja os <a href="./termos.html">termos</a>.</p>
+    <p><b>Esqueci a senha.</b> Na tela de entrada, toque em “Esqueci minha senha” e abra o link no mesmo aparelho.</p>
+    <p><b>Quero sair do teste.</b> Em Mais, faça um backup se quiser guardar e toque em “Excluir minha conta”.</p>
+  </div>
+
+  <p><a class="botao" href="./">Abrir o app</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Termos do teste · Plantão em Dia</title>
+<link rel="icon" href="./icon.svg" />
+<style>
+:root { --bg: #f3f6f5; --surface: #fff; --line: #dde5e2; --fg: #17211f; --muted: #5d6b67; --accent: #0f766e; --accent-soft: #d5f0eb; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0e1513; --surface: #16201d; --line: #2a3934; --fg: #e7efec; --muted: #94a5a0; --accent: #2dd4bf; --accent-soft: #123a35; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 28px max(18px, env(safe-area-inset-left)) 48px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+header img { width: 44px; height: 44px; border-radius: 12px; }
+h1 { font-size: 1.6rem; line-height: 1.2; margin: 0; text-wrap: balance; }
+h2 { font-size: 1.12rem; margin: 30px 0 8px; }
+.sub { color: var(--muted); margin: 0 0 18px; }
+.selo { display: inline-block; background: var(--accent-soft); color: var(--accent); border-radius: 99px; padding: 2px 10px; font-size: .78rem; font-weight: 700; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 12px 0; }
+ol, ul { padding-left: 1.3em; } li { margin: 6px 0; }
+.check li { list-style: none; position: relative; } .check li::before { content: "☐"; position: absolute; left: -1.3em; color: var(--accent); }
+a { color: var(--accent); }
+.botao { display: inline-block; background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 12px; margin-top: 8px; }
+small, .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="./icon-192.png" alt="" /><div><h1>Termos do teste e privacidade</h1><span class="selo">Versão de 11/12/2026</span></div></header>
+  <p class="sub">Leitura de 2 minutos. Ao criar a conta ou tocar em “Começar”, você concorda com estes termos.</p>
+
+  <h2>O que é este teste</h2>
+  <p>O Plantão em Dia está em versão de teste, gratuita, para profissionais de saúde convidados. Ele pode mudar, ter falhas ou ficar fora do ar em alguns momentos. Os valores calculados (líquido estimado, descontos, atrasos) são estimativas para organização pessoal: confira sempre com seus comprovantes, notas fiscais e com seu contador. O app não substitui a contabilidade oficial.</p>
+
+  <h2>Quais dados guardamos</h2>
+  <ul>
+    <li>Seu e-mail e sua senha. A senha é guardada criptografada pelo serviço de login; ninguém consegue lê-la.</li>
+    <li>O que você cadastrar: nome, profissão, locais, plantões, valores, pagamentos, números de nota fiscal e contatos de quem paga.</li>
+    <li>As mensagens que você enviar pelo botão “opinar”.</li>
+    <li>Avisos técnicos de erro: tela em que ocorreu, versão do app, tamanho da tela e tipo de navegador. Eles não incluem seus valores nem seus plantões.</li>
+  </ul>
+
+  <h2>Para que usamos</h2>
+  <p>Somente para o app funcionar para você e para melhorar o app durante o teste. Não vendemos nem compartilhamos seus dados com terceiros para publicidade ou qualquer outro fim.</p>
+
+  <h2>Onde ficam e quem tem acesso</h2>
+  <ul>
+    <li>Banco de dados e login: <b>Supabase</b>, com servidores nos Estados Unidos. O site é hospedado no <b>GitHub Pages</b>.</li>
+    <li>Uma cópia fica no seu aparelho para o app funcionar sem internet. Ela é apagada quando você toca em “Sair”.</li>
+    <li>Pelo app, cada conta enxerga apenas os próprios dados. A pessoa responsável pelo teste tem acesso técnico ao banco apenas para manutenção, correção de erros e suporte.</li>
+    <li>A conexão é criptografada (HTTPS) e cada conta é isolada por regras de segurança no banco.</li>
+  </ul>
+
+  <h2>Seus direitos (LGPD)</h2>
+  <ul>
+    <li><b>Acessar e levar seus dados:</b> Mais → Fazer backup (arquivo completo) ou Relatórios → Exportar Excel/CSV.</li>
+    <li><b>Corrigir:</b> edite qualquer informação no próprio app.</li>
+    <li><b>Excluir tudo:</b> Mais → Excluir minha conta. A conta e todos os dados são apagados de forma definitiva.</li>
+    <li><b>Retirar o consentimento:</b> a qualquer momento, excluindo a conta.</li>
+  </ul>
+
+  <h2>Fim do teste</h2>
+  <p>Se o teste terminar ou mudar de forma (por exemplo, virar um serviço pago), você será avisado pelo app com antecedência e poderá exportar seus dados antes de qualquer mudança.</p>
+
+  <h2>Contato</h2>
+  <p>Dúvidas, pedidos sobre seus dados ou problemas: use o botão <b>“opinar”</b> dentro do app. Toda mensagem é lida.</p>
+
+  <p><a class="botao" href="./">Voltar ao app</a></p>
+</main>
+</body>
+</html>
